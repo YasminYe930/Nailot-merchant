@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Meituan Nail AI – Merchant OS",
+  "description": "智能美甲门店管理系统 (Merchant OS)，支持款式 AI 自动打标、经营分析、AI 团购生成、智能排班与翻车干预。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
